@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04T22:41:43.264Z",
+  "asOf": "2026-12-05T01:09:53.717Z",
   "source": "yahoo",
   "range": "2y",
   "interval": "1d",
@@ -23,84 +23,84 @@
       "status": "ok",
       "asOf": "2026-12-04T21:00:00.000Z",
       "price": 728.08,
-      "bars": 501
+      "bars": 500
     },
     {
       "symbol": "QQQ",
       "status": "ok",
       "asOf": "2026-12-04T21:00:00.000Z",
       "price": 654.41,
-      "bars": 501
+      "bars": 500
     },
     {
       "symbol": "VTI",
       "status": "ok",
       "asOf": "2026-12-04T21:00:00.000Z",
       "price": 359.9,
-      "bars": 501
+      "bars": 500
     },
     {
       "symbol": "VXUS",
       "status": "ok",
       "asOf": "2026-12-04T21:00:00.000Z",
       "price": 80.53,
-      "bars": 501
+      "bars": 500
     },
     {
       "symbol": "EFA",
       "status": "ok",
       "asOf": "2026-12-04T21:00:00.000Z",
       "price": 101.56,
-      "bars": 501
+      "bars": 500
     },
     {
       "symbol": "BND",
       "status": "ok",
       "asOf": "2026-12-04T21:00:01.000Z",
       "price": 70.91,
-      "bars": 501
+      "bars": 500
     },
     {
       "symbol": "TLT",
       "status": "ok",
       "asOf": "2026-12-04T21:00:01.000Z",
       "price": 80.51,
-      "bars": 501
+      "bars": 500
     },
     {
       "symbol": "VNQ",
       "status": "ok",
       "asOf": "2026-12-04T21:00:00.000Z",
       "price": 96.64,
-      "bars": 501
+      "bars": 500
     },
     {
       "symbol": "GLD",
       "status": "ok",
       "asOf": "2026-12-04T21:00:00.000Z",
       "price": 346.91,
-      "bars": 501
+      "bars": 500
     },
     {
       "symbol": "AAPL",
       "status": "ok",
       "asOf": "2026-12-04T21:00:01.000Z",
       "price": 345.87,
-      "bars": 501
+      "bars": 500
     },
     {
       "symbol": "MSFT",
       "status": "ok",
       "asOf": "2026-12-04T21:00:01.000Z",
       "price": 450,
-      "bars": 501
+      "bars": 500
     },
     {
       "symbol": "NVDA",
       "status": "ok",
       "asOf": "2026-12-04T21:00:01.000Z",
       "price": 138.81,
-      "bars": 501
+      "bars": 500
     }
   ],
   "summary": {
