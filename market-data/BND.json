@@ -1,7 +1,7 @@
 {
   "symbol": "BND",
   "asOf": "2026-12-11T21:00:01.000Z",
-  "fetchedAt": "2026-12-12T09:50:48.657Z",
+  "fetchedAt": "2026-12-12T11:01:52.710Z",
   "source": "yahoo",
   "range": "2y",
   "interval": "1d",
@@ -12,7 +12,7 @@
     "changePercent": 0.12631578947368902,
     "high52": 75.23,
     "low52": 69.65,
-    "volume": 10994502,
+    "volume": 10996667,
     "asOf": "2026-12-11T21:00:01.000Z",
     "simulated": false
   },

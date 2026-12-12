@@ -1,7 +1,7 @@
 {
   "symbol": "SPY",
   "asOf": "2026-12-11T21:00:00.000Z",
-  "fetchedAt": "2026-12-12T09:50:46.526Z",
+  "fetchedAt": "2026-12-12T11:01:50.364Z",
   "source": "yahoo",
   "range": "2y",
   "interval": "1d",
