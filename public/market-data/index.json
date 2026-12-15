@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-15T14:16:07.543Z",
+  "asOf": "2026-12-15T15:23:38.274Z",
   "source": "yahoo",
   "range": "2y",
   "interval": "1d",
@@ -21,86 +21,86 @@
     {
       "symbol": "SPY",
       "status": "ok",
-      "asOf": "2026-12-14T21:00:00.000Z",
-      "price": 697.43,
-      "bars": 500
+      "asOf": "2026-12-15T15:23:30.000Z",
+      "price": 697.03,
+      "bars": 501
     },
     {
       "symbol": "QQQ",
       "status": "ok",
-      "asOf": "2026-12-14T21:00:00.000Z",
-      "price": 631.8,
-      "bars": 500
+      "asOf": "2026-12-15T15:23:31.000Z",
+      "price": 634.86,
+      "bars": 501
     },
     {
       "symbol": "VTI",
       "status": "ok",
-      "asOf": "2026-12-14T21:00:00.000Z",
-      "price": 344.55,
-      "bars": 500
+      "asOf": "2026-12-15T15:23:30.000Z",
+      "price": 344.365,
+      "bars": 501
     },
     {
       "symbol": "VXUS",
       "status": "ok",
-      "asOf": "2026-12-14T21:00:00.000Z",
-      "price": 77.42,
-      "bars": 500
+      "asOf": "2026-12-15T15:23:33.000Z",
+      "price": 77.07,
+      "bars": 501
     },
     {
       "symbol": "EFA",
       "status": "ok",
-      "asOf": "2026-12-14T21:00:00.000Z",
-      "price": 97.53,
-      "bars": 500
+      "asOf": "2026-12-15T15:23:33.000Z",
+      "price": 96.385,
+      "bars": 501
     },
     {
       "symbol": "BND",
       "status": "ok",
-      "asOf": "2026-12-14T21:00:01.000Z",
-      "price": 71.51,
-      "bars": 500
+      "asOf": "2026-12-15T15:23:31.000Z",
+      "price": 71.46,
+      "bars": 501
     },
     {
       "symbol": "TLT",
       "status": "ok",
-      "asOf": "2026-12-14T21:00:01.000Z",
-      "price": 82.34,
-      "bars": 500
+      "asOf": "2026-12-15T15:23:33.000Z",
+      "price": 82.07,
+      "bars": 501
     },
     {
       "symbol": "VNQ",
       "status": "ok",
-      "asOf": "2026-12-14T21:00:00.000Z",
-      "price": 94.82,
-      "bars": 500
+      "asOf": "2026-12-15T15:23:35.000Z",
+      "price": 95.41,
+      "bars": 501
     },
     {
       "symbol": "GLD",
       "status": "ok",
-      "asOf": "2026-12-14T21:00:00.000Z",
-      "price": 335.36,
-      "bars": 500
+      "asOf": "2026-12-15T15:23:35.000Z",
+      "price": 338.55,
+      "bars": 501
     },
     {
       "symbol": "AAPL",
       "status": "ok",
-      "asOf": "2026-12-14T21:00:01.000Z",
-      "price": 332.67,
-      "bars": 500
+      "asOf": "2026-12-15T15:23:36.000Z",
+      "price": 330.18,
+      "bars": 501
     },
     {
       "symbol": "MSFT",
       "status": "ok",
-      "asOf": "2026-12-14T21:00:01.000Z",
-      "price": 428.19,
-      "bars": 500
+      "asOf": "2026-12-15T15:23:36.000Z",
+      "price": 432.065,
+      "bars": 501
     },
     {
       "symbol": "NVDA",
       "status": "ok",
-      "asOf": "2026-12-14T21:00:00.000Z",
-      "price": 123.62,
-      "bars": 500
+      "asOf": "2026-12-15T15:23:36.000Z",
+      "price": 121.32,
+      "bars": 501
     }
   ],
   "summary": {
