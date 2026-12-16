@@ -4,8 +4,8 @@
 # Publishing: GITHUB_TOKEN pushes do NOT trigger branch-based Pages builds, so
 # this workflow deploys via actions/deploy-pages after refreshing JSON.
 # One-time setting (ERD): Settings → Pages → Source → GitHub Actions.
-# Commits to main keep market-data in git history; the deploy job is what
-# makes the live site pick up new snapshots.
+# Commits to main keep market-data in git history. Deploy is its own job so
+# Pages lists the artifact only after fetch has finished uploading it.
 
 name: Fetch market data
 
@@ -29,11 +29,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -73,6 +68,22 @@ jobs:
         with:
           path: _site
 
+  # actions/deploy-pages lists artifacts once and does not retry. When deploy
+  # was a step in fetch, that lookup sometimes ran a few hundred milliseconds
+  # after upload-pages-artifact had finalized "github-pages" and still got
+  # "Found 0 artifact(s)" (Dec 8, Dec 15 ×2, Dec 16: 4 of the last 30 runs).
+  # This job starts only after fetch finishes, which is the layout
+  # deploy-pages documents.
+  deploy:
+    needs: fetch
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deploy
         uses: actions/deploy-pages@v4
