@@ -1,15 +1,15 @@
 {
   "symbol": "AAPL",
   "asOf": "2026-12-22T21:00:01.000Z",
-  "fetchedAt": "2026-12-22T23:25:08.177Z",
+  "fetchedAt": "2026-12-23T01:19:41.119Z",
   "source": "yahoo",
   "range": "2y",
   "interval": "1d",
   "quote": {
     "symbol": "AAPL",
     "price": 341.54,
-    "previousClose": 342.010009765625,
-    "changePercent": -0.13742573381026804,
+    "previousClose": 337.760009765625,
+    "changePercent": 1.119134925711896,
     "high52": 360.83,
     "low52": 243.42,
     "volume": 32482204,
@@ -3516,13 +3516,6 @@
       "low": 336,
       "volume": 39083800,
       "date": "2026-12-21"
-    },
-    {
-      "close": 341.5400085449219,
-      "high": 345.6000061035156,
-      "low": 340.7200012207031,
-      "volume": 32482204,
-      "date": "2026-12-22"
     }
   ]
 }
