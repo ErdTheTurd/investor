@@ -1,15 +1,15 @@
 {
   "symbol": "VXUS",
   "asOf": "2026-12-29T21:00:00.000Z",
-  "fetchedAt": "2026-12-29T23:49:58.285Z",
+  "fetchedAt": "2026-12-30T01:51:19.013Z",
   "source": "yahoo",
   "range": "2y",
   "interval": "1d",
   "quote": {
     "symbol": "VXUS",
     "price": 77.97,
-    "previousClose": 78.11000061035156,
-    "changePercent": -0.1792351930067838,
+    "previousClose": 78.5,
+    "changePercent": -0.6751592356687912,
     "high52": 88.62,
     "low52": 74.3,
     "volume": 7981218,
@@ -3516,13 +3516,6 @@
       "low": 77.62000274658203,
       "volume": 8837100,
       "date": "2026-12-28"
-    },
-    {
-      "close": 77.97000122070312,
-      "high": 78.20500183105469,
-      "low": 77.87999725341797,
-      "volume": 7981218,
-      "date": "2026-12-29"
     }
   ]
 }
