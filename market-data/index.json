@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-31T21:29:49.132Z",
+  "asOf": "2026-12-31T23:48:05.239Z",
   "source": "yahoo",
   "range": "2y",
   "interval": "1d",
@@ -22,7 +22,7 @@
       "symbol": "SPY",
       "status": "ok",
       "asOf": "2026-12-31T21:00:00.000Z",
-      "price": 723.38,
+      "price": 723.41,
       "bars": 501
     },
     {
@@ -50,7 +50,7 @@
       "symbol": "EFA",
       "status": "ok",
       "asOf": "2026-12-31T21:00:00.000Z",
-      "price": 99.07,
+      "price": 99.09,
       "bars": 501
     },
     {
